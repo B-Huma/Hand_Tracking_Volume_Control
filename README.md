@@ -1,2 +1,2 @@
 # Hand_Tracking_Volume_Control
-Hand tracking and volume control with mediapipe and pycaw
+I made a volume control project with mediapipe's hand landmark. You can control your computer's volume level with your thumb and index finger. 
